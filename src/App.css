@@ -1,8 +1,37 @@
 #root {
-  max-width: 1280px;
+  /* max-width: ; */
+  width:100%;
   margin: 0 auto;
-  padding: 2rem;
+  /* padding: 2rem; */
   text-align: center;
+}
+
+.gallery-section {
+  background-image: url(src/assets/backgrd.png);
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height:300px;
+}
+
+.bg-beige{ 
+  background-color:#fffefc ;
+  border:1px solid #d3b984 ;
+}
+
+
+.logo-mdt {
+  width: 115px;
+  will-change: filter;
+  transition: filter 300ms;
+  color: #3a2a1a;
+  fill: #3a2a1a;
+  
+}
+
+a.website {
+  color: #3a2a1a;
 }
 
 .logo {
